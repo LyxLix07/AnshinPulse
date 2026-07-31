@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnshinPulse — Emergency Inactivity Safety for Solo Living in Japan</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="brand-logo">
+                <span class="logo-icon"><i class="fa-solid fa-heart-pulse"></i></span>
+                <span class="logo-text">Anshin<span class="highlight">Pulse</span></span>
+            </a>
+            
+            <nav class="nav-links" id="navLinks">
+                <a href="#how-it-works" data-i18n="nav_how">How It Works</a>
+                <a href="#features" data-i18n="nav_features">Features</a>
+                <a href="#privacy" data-i18n="nav_privacy">Privacy First</a>
+                <a href="#faq" data-i18n="nav_faq">FAQ</a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Multi-Language Switcher -->
+                <div class="lang-switcher-wrapper">
+                    <i class="fa-solid fa-globe lang-icon"></i>
+                    <select id="langSelect" class="lang-select" aria-label="Select Language">
+                        <option value="en">English</option>
+                        <option value="ja">日本語</option>
+                        <option value="zh">中文</option>
+                        <option value="vi">Tiếng Việt</option>
+                    </select>
+                </div>
+
+                <a href="#download" class="btn btn-primary" data-i18n="nav_download">Download App</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge">
+                    <span class="badge-dot"></span> <span data-i18n="hero_badge">Built for Foreigners Living Solo in Japan 🇯🇵</span>
+                </div>
+                <h1 data-i18n="hero_title">Living Alone in Japan? <br><span class="gradient-text">Never Unnoticed in an Emergency.</span></h1>
+                <p class="hero-subtext" data-i18n="hero_subtext">
+                    AnshinPulse detects zero activity on your phone. If you don't touch, move, or unlock your phone within your custom timer, it automatically alerts your family back home and local officials or emergency services in Japan.
+                </p>
+                
+                <div class="hero-buttons">
+                    <a href="#download" class="btn btn-store">
+                        <i class="fa-brands fa-apple"></i>
+                        <div class="btn-text">
+                            <small>Download on the</small>
+                            <span>App Store</span>
+                        </div>
+                    </a>
+                    <a href="#download" class="btn btn-store">
+                        <i class="fa-brands fa-google-play"></i>
+                        <div class="btn-text">
+                            <small>GET IT ON</small>
+                            <span>Google Play</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <strong data-i18n="stat1_val">Automatic Escalation</strong>
+                        <span data-i18n="stat1_sub">Family ➔ Officials / Police</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <strong data-i18n="stat2_val">Zero Activity Trigger</strong>
+                        <span data-i18n="stat2_sub">Custom 12h, 24h, or 48h timers</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phone Simulator -->
+            <div class="hero-mockup">
+                <div class="phone-frame">
+                    <div class="phone-screen">
+                        <div class="app-header">
+                            <span class="status-badge pulse-active"><i class="fa-solid fa-shield-halved"></i> Active Protection</span>
+                            <span class="battery-text"><i class="fa-solid fa-battery-three-quarters"></i> 84%</span>
+                        </div>
+                        
+                        <div class="interactive-card">
+                            <p class="card-label" data-i18n="card_timer_label">Inactivity Safety Timer</p>
+                            <h2 id="timerDisplay">23:59:45</h2>
+                            <p class="timer-desc" data-i18n="card_timer_desc">Resets automatically when you pick up or touch your phone.</p>
+                            <button id="resetDemoBtn" class="btn btn-demo"><i class="fa-solid fa-hand-pointer"></i> <span data-i18n="demo_button">Simulate Phone Touch</span></button>
+                        </div>
+
+                        <div class="mock-contact">
+                            <p data-i18n="mock_escalation"><i class="fa-solid fa-triangle-exclamation"></i> Alert Escalation Pipeline</p>
+                            <div class="contact-pill">
+                                <i class="fa-solid fa-users"></i>
+                                <span>1. Family (LINE / WhatsApp)</span>
+                            </div>
+                            <div class="contact-pill secondary">
+                                <i class="fa-solid fa-building-shield"></i>
+                                <span>2. Embassy / Local Officials</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="how_title">How Inactivity Protection Works</h2>
+                <p data-i18n="how_sub">Automatic safety escalation designed for expats, foreign workers, and international students.</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-icon"><i class="fa-solid fa-clock"></i></div>
+                    <span class="step-number">01</span>
+                    <h3 data-i18n="step1_title">Set Inactivity Limit</h3>
+                    <p data-i18n="step1_desc">Choose your threshold (e.g. 12, 24, or 48 hours). Normal phone touches and movement constantly reset the timer in the background.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-icon"><i class="fa-solid fa-bell-concierge"></i></div>
+                    <span class="step-number">02</span>
+                    <h3>Personal Alarm Check</h3>
+                    <p data-i18n="step2_desc">If the timer reaches zero, your phone plays an urgent sound and displays a loud prompt asking if you are safe.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-icon"><i class="fa-solid fa-truck-medical"></i></div>
+                    <span class="step-number">03</span>
+                    <h3 data-i18n="step3_title">Family & Official Alert</h3>
+                    <p data-i18n="step3_desc">If unanswered, AnshinPulse notifies your emergency contacts overseas and dispatches alert logs to registered local Japanese officials/services.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Grid Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="feat_title">Built Specifically for Foreign Residents</h2>
+                <p data-i18n="feat_sub">Features tailored to bridge the gap between overseas families and Japanese emergency systems.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-building-shield"></i></div>
+                    <h3 data-i18n="f1_title">Local Official & Police Relay</h3>
+                    <p data-i18n="f1_desc">Pre-configure your local Ward Office (Kuyakusho), Embassy contact, or emergency hotline details so assistance arrives directly to your apartment in Japan.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-comments"></i></div>
+                    <h3 data-i18n="f2_title">Global & LINE Integration</h3>
+                    <p data-i18n="f2_desc">Sends direct messages to family overseas via WhatsApp, SMS, or Email, while pinging local friends in Japan via LINE.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-language"></i></div>
+                    <h3 data-i18n="f3_title">Bilingual Emergency Cards</h3>
+                    <p data-i18n="f3_desc">Generates instant Japanese-English health and residence summaries for first responders when triggered.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-plane-slash"></i></div>
+                    <h3 data-i18n="f4_title">Sleep & Travel Pause</h3>
+                    <p data-i18n="f4_desc">Pause protection with one tap when traveling home overseas, sleeping in, or going off-grid on vacation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Privacy First Banner -->
+    <section id="privacy" class="privacy-banner">
+        <div class="container privacy-container">
+            <div class="privacy-content">
+                <h2><i class="fa-solid fa-lock"></i> <span data-i18n="privacy_title">100% On-Device Inactivity Tracking</span></h2>
+                <p data-i18n="privacy_desc">We do not monitor your texts, browsing, or daily habits. The app only listens to basic screen-unlock and motion sensors on your device to keep the timer refreshed locally.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="faq_title">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span data-i18n="q1">How does the app know I haven't touched my phone?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p data-i18n="a1">AnshinPulse uses lightweight background system triggers like screen unlocks, physical movement (accelerometer), and charging plug-ins to verify you are safe.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span data-i18n="q2">Which officials or services can be notified?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p data-i18n="a2">You can set your embassy's citizen support office, local ward office (Kuyakusho) social welfare department, landlord/building manager, or designated emergency response line in Japan.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span data-i18n="q3">What happens if I accidentally forget to touch my phone?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p data-i18n="a3">Before any contacts or officials are notified, AnshinPulse plays a loud 15-minute warning sound and vibrates your phone. You can cancel the emergency dispatch with a simple swipe.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="download" class="cta-section">
+        <div class="container cta-container">
+            <h2 data-i18n="cta_title">Never Worry About Living Solo in Japan</h2>
+            <p data-i18n="cta_sub">Download AnshinPulse today and keep your loved ones and local support informed automatically.</p>
+            <div class="hero-buttons">
+                <a href="#" class="btn btn-store btn-light">
+                    <i class="fa-brands fa-apple"></i>
+                    <div class="btn-text">
+                        <small>Download on the</small>
+                        <span>App Store</span>
+                    </div>
+                </a>
+                <a href="#" class="btn btn-store btn-light">
+                    <i class="fa-brands fa-google-play"></i>
+                    <div class="btn-text">
+                        <small>GET IT ON</small>
+                        <span>Google Play</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="brand-logo">
+                    <span class="logo-icon"><i class="fa-solid fa-heart-pulse"></i></span>
+                    <span class="logo-text">Anshin<span class="highlight">Pulse</span></span>
+                </a>
+                <p data-i18n="footer_brand">Inactivity safety and automatic emergency notification for foreign nationals living in Japan.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Product</h4>
+                <a href="#how-it-works" data-i18n="nav_how">How It Works</a>
+                <a href="#features" data-i18n="nav_features">Features</a>
+                <a href="#privacy" data-i18n="nav_privacy">Privacy</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Support</h4>
+                <a href="#faq" data-i18n="nav_faq">FAQ</a>
+                <a href="#">Japan Police (110) / Fire (119) Info</a>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 AnshinPulse Technologies K.K. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
